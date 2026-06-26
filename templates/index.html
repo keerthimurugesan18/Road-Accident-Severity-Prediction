@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Road Accident Severity Prediction</title>
+
+    <style>
+
+        body{
+            background:#f4f4f4;
+            font-family:Arial;
+            text-align:center;
+            margin-top:60px;
+        }
+
+        .container{
+            width:400px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px gray;
+        }
+
+        select{
+            width:90%;
+            padding:10px;
+            margin:10px;
+        }
+
+        input[type=submit]{
+            background:green;
+            color:white;
+            padding:10px 25px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        input[type=submit]:hover{
+            background:darkgreen;
+        }
+
+        h3{
+            color:red;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Road Accident Severity Prediction</h2>
+
+<form action="/predict" method="POST">
+
+<label><b>Weather</b></label><br>
+
+<select name="weather">
+
+<option>Sunny</option>
+<option>Rainy</option>
+<option>Foggy</option>
+
+</select>
+
+<br>
+
+<label><b>Road Type</b></label><br>
+
+<select name="road">
+
+<option>Highway</option>
+<option>City Road</option>
+
+</select>
+
+<br>
+
+<label><b>Time</b></label><br>
+
+<select name="time">
+
+<option>Morning</option>
+<option>Evening</option>
+<option>Night</option>
+
+</select>
+
+<br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+{% if prediction %}
+
+<h3>Predicted Severity : {{ prediction }}</h3>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>

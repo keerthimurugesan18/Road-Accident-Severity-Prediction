@@ -1,0 +1,41 @@
+Weather,Road_Type,Time,Severity
+Sunny,Highway,Morning,Low
+Sunny,City Road,Morning,Low
+Sunny,Highway,Evening,Medium
+Sunny,City Road,Evening,Low
+Sunny,Highway,Night,Medium
+Sunny,City Road,Night,Medium
+Rainy,Highway,Morning,Medium
+Rainy,City Road,Morning,Medium
+Rainy,Highway,Evening,High
+Rainy,City Road,Evening,Medium
+Rainy,Highway,Night,High
+Rainy,City Road,Night,High
+Foggy,Highway,Morning,High
+Foggy,City Road,Morning,Medium
+Foggy,Highway,Evening,High
+Foggy,City Road,Evening,High
+Foggy,Highway,Night,High
+Foggy,City Road,Night,High
+Sunny,Highway,Morning,Low
+Sunny,City Road,Evening,Low
+Rainy,Highway,Night,High
+Rainy,City Road,Night,Medium
+Foggy,Highway,Night,High
+Sunny,Highway,Evening,Medium
+Rainy,Highway,Morning,Medium
+Foggy,City Road,Morning,Medium
+Sunny,City Road,Night,Medium
+Rainy,Highway,Evening,High
+Foggy,Highway,Evening,High
+Sunny,Highway,Night,Medium
+Rainy,City Road,Morning,Medium
+Foggy,City Road,Night,High
+Sunny,City Road,Morning,Low
+Rainy,Highway,Night,High
+Foggy,Highway,Morning,High
+Sunny,Highway,Morning,Low
+Rainy,City Road,Evening,Medium
+Foggy,City Road,Evening,High
+Sunny,Highway,Evening,Medium
+Rainy,Highway,Night,High
